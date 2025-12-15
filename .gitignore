@@ -1,0 +1,80 @@
+# =========================
+# ENV & SECRETS
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+fynd/
+
+# =========================
+# BUILD / DIST
+# =========================
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# JUPYTER
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =========================
+# LOGS / TEMP
+# =========================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+
+# =========================
+# TESTING
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# DATA (IMPORTANT RULES)
+# =========================
+# Ignore raw datasets
+*.csv
+
+# Ignore generic JSON files
+*.json
+
+# BUT keep required app data
+!task2_dashboard/data/
+!task2_dashboard/data/feedback_store.json

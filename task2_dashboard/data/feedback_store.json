@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "rating": 4,
+    "review": "The food quality was excellent, but the service was slightly slow.\n",
+    "ai_response": "Thank you for your feedback! We appreciate you taking the time to share your thoughts, and we're glad some aspects resonated with you. We'll keep improving!",
+    "ai_summary": "[Positive] The food quality was excellent, but the service was slightly",
+    "ai_action": "Maintain current standards and gather testimonial",
+    "timestamp": "2025-12-15T15:40:06.296364",
+    "status": "resolved",
+    "updated_at": "2025-12-15T18:22:36.908346"
+  },
+  {
+    "id": 2,
+    "rating": 2,
+    "review": "Delivery was delayed and customer support was slow to respond.",
+    "ai_response": "We're truly sorry to hear about your experience. Your feedback is invaluable to us, and we take it seriously. Our team is committed to addressing your concerns. Please reach out if we can help make things right.",
+    "ai_summary": "[Negative] Delivery was delayed and customer support was slow to respon",
+    "ai_action": "Optimize service speed and staff training",
+    "timestamp": "2025-12-15T18:26:10.427017",
+    "status": "reviewed",
+    "updated_at": "2025-12-15T18:29:30.871653"
+  },
+  {
+    "id": 3,
+    "rating": 5,
+    "review": "Fantastic experience! The app is smooth and customer service was excellent.",
+    "ai_response": "Thank you for the wonderful feedback! We're thrilled you had a great experience and will continue striving for excellence. We'd love to see you again soon!",
+    "ai_summary": "[Positive] Fantastic experience! The app is smooth and customer service",
+    "ai_action": "Request customer for testimonial or referral opportunity",
+    "timestamp": "2025-12-15T18:31:45.179557",
+    "status": "new"
+  },
+  {
+    "id": 4,
+    "rating": 3,
+    "review": "Very bad experience. App crashed multiple times and support was unhelpful.",
+    "ai_response": "Thank you for taking the time to share your feedback. We hear your concerns and are actively working to improve. We'd appreciate another chance to serve you better!",
+    "ai_summary": "[Neutral] Very bad experience. App crashed multiple times and support ",
+    "ai_action": "Solicit detailed feedback for improvement areas",
+    "timestamp": "2025-12-15T18:32:01.537740",
+    "status": "new"
+  }
+]
